@@ -1,16 +1,12 @@
 # Detecting anomalies with Azure Anomaly Detection Univariate API
 
-In this unit you will run the climate anomaly BASIC application, create an Azure Anomaly Detection API service, and install support for Jupyter Notebooks.
+In this unit you will create an Azure Anomaly Detection API service, and install support for Jupyter Notebooks.
 
 To learn more about Azure Anomaly Detector API, refer to the [Anomaly Detector API Documentation](https://docs.microsoft.com/azure/cognitive-services/anomaly-detector/).
 
-## Generate climate data with anomalies
+## Generate workspace health data with anomalies
 
-Climate change is gradual. To generate a climate change data set run the following BASIC application from the Altair web terminal for at **least two hours**. The anomaly application will generate climate data, injecting some some random temperate data which will be detected by the Azure Anomaly Detector API service.
-
-```cpm
-mbasic anomaly
-```
+The Azure Sphere Healthy workspaces app generates data for anomaly detection.
 
 ## Create an Anomaly Detector resource in Azure portal
 
