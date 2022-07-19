@@ -14,7 +14,7 @@ Navigate the wiki sidebar documentation starting with [setting up the Azure Sphe
 
 ## What you will learn
 
-You will learn about building secure Edge solutions with Azure Sphere, Azure IoT Central, and you will learn about the Azure Anomaly Detector API service.  The Azure Anomaly Detector service supports univariate and multivariate APIs to monitor data over time and detect anomalies with machine learning. Get insight into your data, regardless of volume, industry, or scenario.
+You will learn about building secure Edge solutions with Azure Sphere, Azure IoT Central, and you will learn about the Azure Anomaly Detector API service.  The Azure Anomaly Detector service supports univariate and multivariate APIs to monitor data over time and detect anomalies with machine learning. Get insight into your time series data, regardless of volume, industry, or scenario.
 
 ![](./media/univariate-anomalies.png)
 
