@@ -1,4 +1,4 @@
-# Healthy Spaces CO2 and Azuze Anomaly Detector API
+# Healthy Spaces CO2 and Azure Anomaly Detector APIs
 
 Create healthier safer workspaces by monitoring CO2, temperature, and humidity levels with [Azure Sphere](https://azure.microsoft.com/services/azure-sphere/?WT.mc_id=julyot-co2-dglover), [Azure IoT Central](https://azure.microsoft.com/en-gb/services/iot-central/?WT.mc_id=julyot-co2-dglover), and [Azure Anomaly Detector](https://docs.microsoft.com/azure/cognitive-services/anomaly-detector/).
 
@@ -33,13 +33,8 @@ You will learn about building secure Edge solutions with Azure Sphere, Azure IoT
 1. [Azure Anomaly Detector API](https://docs.microsoft.com/en-us/azure/cognitive-services/anomaly-detector/)
 1. [Azure Sphere Documentation](https://docs.microsoft.com/azure-sphere/)
 1. [Develop secure IoT Solutions for Azure Sphere with IoT Hub](https://docs.microsoft.com/learn/modules/develop-secure-iot-solutions-azure-sphere-iot-hub/)
-1. [Develop secure IoT solutions for Azure Sphere, Azure RTOS, and Azure IoT Central](https://docs.microsoft.com/learn/modules/develop-secure-iot-solutions-azure-sphere-iot-central/)
 
 ---
-
-## Why monitor CO2 levels
-
-The COVID-19 pandemic inspired this project. CO2 levels can impact your productivity and mental health. CO2 levels can also indicate how ventilated an area is. Well ventilated shared spaces will be critical as we return to a "new" normal.
 
 ## Create safer spaces
 
@@ -65,22 +60,15 @@ These are the solution requirements:
 1. Chart CO2 levels, along with temperature, pressure, and humidity.
 1. Provide an audible and visual alert for high CO2 levels.
 1. Set CO2 alert levels for a given device.
-1. Control when OS and application updates are applied.
-1. Automatic restart if the application fails.
-1. Access to central error reports for all the devices.
-1. IoT Plug and Play support for IoT Central.
+1. Detect workspace environment anomalies
 
 ## What you will learn from implementing the CO2 monitoring solution
 
-The goal of the solution is also to demonstrate best practices for Azure Sphere solutions. You will learn how to do the following:
+You will learn how to do the following:
 
 1. Set up Azure Sphere security.
 1. Publish telemetry to IoT Central.
-1. Update "device to cloud" properties for point in time reporting in IoT Central.
-1. Update IoT Central "cloud to device" properties to set CO2 "Buzzer" alert levels.
 1. Anomaly detection with Azure Anomaly Detector APIs.
-
-> IoT Central is a cloud-based IoT solution built on Azure IoT Hub. IoT Central properties use IoT Hub Device Twins. IoT Central commands use IoT Hub direct methods.
 
 ---
 
@@ -115,23 +103,18 @@ The CO2 monitor project supports the following hardware configurations.
 ### Avnet Azure Sphere with Click peripherals
 
 1. [Avnet Azure Sphere Starter Kit Rev 1 or Rev 2](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-ms-mt3620-sk-g-3074457345636825680/)
-1. [MikroE HVAC Click](https://www.mikroe.com/hvac-click)
 1. [MikroE BUZZ Click](https://www.mikroe.com/buzz-click)
+1. [MikroE HVAC Click](https://www.mikroe.com/hvac-click)
+    The MikroE HVAC Click uses the Sensirion SDC41 CO2, Temperature, and humidity sensor. Calibration of the sensor is also required, see [the SDC4x datasheet](https://cdn.sparkfun.com/assets/d/4/9/a/d/Sensirion_CO2_Sensors_SCD4x_Datasheet.pdf)
 
 #### Set up
 
 1. Insert the MikroE BUZZ Click into socket 1 of the Avnet Azure Sphere starter kit.
 1. Insert the MikroE HVAC Click into socket 2 of the Avnet Azure Sphere starter kit.
 
-![This image shows the Avnet Azure Sphere with click and grove peripherals](media/avnet_plus_clicks.png)
+![This image shows the Avnet Azure Sphere with click and grove peripherals](media/co2_monitor_clicks.png)
 
 ---
-
-### The Sensirion SDC41 CO2 Sensor
-
-The MikroE HVAC Click uses the Sensirion SDC41 CO2, Temperature, and humidity sensor. Calibration of the sensor is also required, see [the SDC4x datasheet](https://cdn.sparkfun.com/assets/d/4/9/a/d/Sensirion_CO2_Sensors_SCD4x_Datasheet.pdf)
-
-![This image shows the MikroE HVAC click](media/hvac-click-thickbox_default-1.jpg)
 
 ### Avnet Azure Sphere onboard sensors
 
@@ -140,7 +123,6 @@ The MikroE HVAC Click uses the Sensirion SDC41 CO2, Temperature, and humidity se
 The Avnet Azure Sphere starter kit has several onboard sensors, including temperature, pressure, light, and an accelerometer. This solution uses the onboard air pressure and the light sensor.
 
 So, with the CO2 sensor from Sensirion and the Avnet onboard sensors, there are sensors for carbon dioxide, temperature, humidity, pressure, and light.
-
 
 ## License
 

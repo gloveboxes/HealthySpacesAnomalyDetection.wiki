@@ -4,7 +4,7 @@ In this unit you will create an Azure Anomaly Detection API service, and install
 
 To learn more about Azure Anomaly Detector API, refer to the [Anomaly Detector API Documentation](https://docs.microsoft.com/azure/cognitive-services/anomaly-detector/).
 
-## Generate workspace health data with anomalies
+## Generate workspace health data
 
 The Azure Sphere Healthy workspaces app generates data for anomaly detection.
 
