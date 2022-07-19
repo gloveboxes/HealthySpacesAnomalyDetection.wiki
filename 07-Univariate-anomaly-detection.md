@@ -21,10 +21,13 @@ Ensure that you have the latest pip; older versions may have trouble with some d
 
 1. Update to the latest pip
 
-    ```bash
+    <!-- ```bash
     pip3 install --upgrade pip
-    ```
+    ``` -->
 
+    ```bash
+    python.exe -m pip install --upgrade pip
+    ```
 1. Install required Python libraries
 
     ```bash
@@ -52,15 +55,31 @@ device_id = "REPLACE_WITH_YOUR_IOT_CENTRAL_DEVICE_ID"
 blob_conn_str="REPLACE_WITH_YOUR_STORAGE_ACCOUNT_CONNECTION_STRING"
 ```
 
+### Blob filter
+
+![](./media/storage_explorer_blob_filter.png)
+
+```python
+blob_filter = "REPLACE_WITH_YOUR_BLOB_FILTER/"
+```
+
+![](./media/storage_explorer_reveal_path.png)
+
+```python
+blob_filter = "d89eef5e-6e74-43cf-aa04-2f36e81b91da/25/2022/07/19/"
+```
+
 ## Run the Anomaly Detector Jupyter Notebook
 
-Select **Run All** from the Jupyter Notebook memu.
+Select **Run All** from the Jupyter Notebook menu.
 
 ![The image shows where the Run All button is displayed in VS Code](media/JupyterNotebookRun.png)
 
-The Jupyter Notebook will take approx 2 to 5 minutes to execute depending on how long you have been running the anomaly BASIC application.
+The Jupyter Notebook will take approx 2 to 5 minutes to execute depending on how long you have been running the CO2 monitor for and what level of filtering you are using.
 
 When the Jupyter Notebook has completed, a chart similar to the following image will be displayed.
+
+### CO2 Anomaly Chart
 
 ![The image shows the output from from running the Anomaly Detector Jupyter Notebook.](media/bokeh_plot.png)
 

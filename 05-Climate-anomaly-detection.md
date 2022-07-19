@@ -42,18 +42,18 @@ Climate data from the Altair emulator will be stored in an Azure Storage Account
 
 ### Create an Azure Storage account environment variable
 
-An Azure Storage Account must have a globally unique name. Append lower case characters to the end of **weatherstorage**. For example, a unique Azure Storage Account name could be **weatherstoragedng**.
+An Azure Storage Account must have a globally unique name. Append lower case characters to the end of **workspacestorage**. For example, a unique Azure Storage Account name could be **workspacestoragedng**.
 
 ### Create the Azure Storage Account
 
 ```bash
-az storage account create -n weatherstorage<append_unique_letters> -g ClimateMonitor --sku Standard_LRS
+az storage account create -n workspacestorage<append_unique_letters> -g WorkSpaces --sku Standard_LRS
 ```
 
 ## Get the Azure Storage Account connection string
 
 ```bash
-az storage account show-connection-string -n <REPLACE_WITH_NAME_OF_STORAGE_ACCOUNT_CREATED> -g ClimateMonitor 
+az storage account show-connection-string -n <REPLACE_WITH_NAME_OF_STORAGE_ACCOUNT_CREATED> -g WorkSpaces 
 ```
 
 Save the Azure Storage Account connection string somewhere safe as you'll need it when exporting data from IoT Central.
@@ -61,7 +61,7 @@ Save the Azure Storage Account connection string somewhere safe as you'll need i
 ## Create an Azure Storage Account Container
 
 ```bash
-az storage container create --name weather --account-name  weatherstorage<append_unique_letters> --connection-string "REPLACE_WITH_STORAGE_ACCOUNT_CONNECTION_STRING"
+az storage container create --name workspaces --account-name  workspacestorage<append_unique_letters> --connection-string "REPLACE_WITH_STORAGE_ACCOUNT_CONNECTION_STRING"
 ```
 
 <!-- ## Create a namespace environment variable
